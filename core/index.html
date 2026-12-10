@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>…</title><style>body{margin:0;background:#112e28}</style></head><body>
+<script>
+// Permanent address on the NFC tag for this print. Only target.json changes when the companion moves.
+fetch("../target.json",{cache:"no-store"}).then(r=>r.json()).then(t=>{const u=new URL(t.url);u.searchParams.set("print","core");location.replace(u.toString());}).catch(()=>location.replace("../soon/"));
+</script></body></html>
